@@ -2,25 +2,25 @@ class Ipnetwork < Formula
   desc "Command-line utility for complex IPv4 and IPv6 network calculations"
   homepage "https://github.com/lduchosal/ipnetwork"
   license "BSD-2-Clause"
-  version "4.1.1"
+  version "4.2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lduchosal/ipnetwork/releases/download/4.1.1/ipnetwork-osx-arm64.tar.gz"
-      sha256 "24fa5fc8fdadba5e3a7beacba1a0316e0501f7c094f02b4ecd22648cabda3d00"
+      url "https://github.com/lduchosal/ipnetwork/releases/download/4.2.0/ipnetwork-osx-arm64.tar.gz"
+      sha256 "dc91b398a17827af213f9ea8fe77c94f10271f5422da75f52a8c0ef1020abb70"
     else
-      url "https://github.com/lduchosal/ipnetwork/releases/download/4.1.1/ipnetwork-osx-x64.tar.gz"
-      sha256 "3107fdde7a79c8270de60dfcacc420fa71eaa64c8611f7e95cf9a1efa96b3f80"
+      url "https://github.com/lduchosal/ipnetwork/releases/download/4.2.0/ipnetwork-osx-x64.tar.gz"
+      sha256 "e71e2a1e55c3574c4bf1633de14d4e82a6601274dc2b5918ed34eb61e5e0203f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lduchosal/ipnetwork/releases/download/4.1.1/ipnetwork-linux-arm64.tar.gz"
-      sha256 "7a878a163885cfc0d46b73a528a05420e5bbd69f841f22eb9371a78443b3a1bd"
+      url "https://github.com/lduchosal/ipnetwork/releases/download/4.2.0/ipnetwork-linux-arm64.tar.gz"
+      sha256 "5197c1862a40eb5fbaf843bd4dcfc6bf11712e6cdd8f7c88d55719fc4014e581"
     else
-      url "https://github.com/lduchosal/ipnetwork/releases/download/4.1.1/ipnetwork-linux-x64.tar.gz"
-      sha256 "793c2211a3f2f815cba32bac3497f961d9f349b407b379ef234e69b39a10df6c"
+      url "https://github.com/lduchosal/ipnetwork/releases/download/4.2.0/ipnetwork-linux-x64.tar.gz"
+      sha256 "027eef6ca9b70e3a91f5850f090992ccd6aef9fc1189d3de00bfce2c535b7521"
     end
   end
 
